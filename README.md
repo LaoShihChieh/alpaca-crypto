@@ -312,6 +312,20 @@ with genuine edge on 2024 data would not disappear so completely under a
 different regime. These gaps indicate the strategies learned the specific
 character of a 2024 bull market, not a durable statistical regularity.
 
+**Capital scale was not the binding constraint.** The $100 account size did
+not cause these failures. The shuffle test is scale-free: it compares the
+strategy against scrambled versions of the same return sequence, and that
+comparison is identical at any account size. The three strategies that failed
+it — dual-EMA and both Hurst variants — had no signal edge that additional
+capital could create. Fees are charged as a percentage of trade value, so fee
+drag is also scale-invariant: a larger account running the RSI strategy would
+still lose ~24% of equity to fees per 180-day window. Capital scales the
+dollar amounts; it does not scale the edge. The one path where budget could
+matter — accessing lower fee tiers or maker-rebate venues — only helps a
+strategy that already has positive expectation underneath its execution costs,
+which none of these demonstrated. The $100 constraint made the fee problem
+visible sooner; it did not create it.
+
 ---
 
 ## What Would Be Required for Edge (and Why It Was Not Pursued Here)
